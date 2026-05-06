@@ -573,7 +573,7 @@ Returns **full event objects** (not just RSVP rows) for every event the user has
 curl -s http://localhost:8080/api/users/1/rsvps | jq
 ```
 
----
+--- 
 
 ## AI Usage Documentation
 
