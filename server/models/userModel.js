@@ -11,7 +11,7 @@ module.exports.list = async () => {
 
 
 module.exports.find = async (user_id) => {
-    const query = 'SELECT * FROM users WHERE username = $1';
+    const query = 'SELECT user_id, username FROM users WHERE user_id = $1';
     const { rows } = await pool.query(query, [user_id]);
     return rows[0] || null;
 };

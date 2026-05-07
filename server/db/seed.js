@@ -63,7 +63,7 @@ const seed = async () => {
     const radioHallResponse = await pool.query(insertEventSql, [
         'Radio Hall festival',
         'A full-day deep dive into Radio Hall history, with Great Music and food.',
-        '2026-06-14', 'Radio Hall, New York, NY', 'festival', 400, gabeId,
+        '2026-06-14', 'Radio Hall, New York, NY', 'concert', 400, gabeId,
     ]);
     const nodeWorkshopResponse = await pool.query(insertEventSql, [
         'Node.js Performance Workshop',

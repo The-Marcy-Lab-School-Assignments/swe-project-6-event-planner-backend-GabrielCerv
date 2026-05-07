@@ -10,7 +10,7 @@ const listEvents = async (req, res, next) => {
 };
 const listUserEvents = async (req, res, next) => {
     try {
-        const { user_id } = req.body;
+        const user_id = Number(req.params.user_id);
         const events = await eventModel.listByUser(user_id)
         res.status(200).send(events);
     } catch (err) {
@@ -50,3 +50,4 @@ const deleteEvent = async (req, res, next) => {
 };
 
 
+module.exports = { listEvents, listUserEvents, createEvent, updateEvent, deleteEvent }
